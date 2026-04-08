@@ -37,7 +37,7 @@
 ## System Domains Health
 
 ### Epic 1: Foundation
-- ⚪ `data-layer`
+- 🟢 `data-layer`
 - ⚪ `seed-scenarios`
 - ⚪ `app-shell`
 - ⚪ `landing-experience`
