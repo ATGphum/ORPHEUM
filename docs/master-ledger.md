@@ -40,7 +40,7 @@
 - 🟢 `data-layer`
 - 🟡 `seed-scenarios` — MUTATION: "seed-scenarios-genesis" (epic: foundation)
 - 🟢 `app-shell`
-- ⚪ `landing-experience`
+- 🟢 `landing-experience`
 
 ### Epic 2: Spatial & Collection
 - ⚪ `constraint-engine`

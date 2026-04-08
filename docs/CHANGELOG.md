@@ -8,3 +8,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **Genesis:** Constitution, design doctrine, and 5-epic sequence generated from brief
 - **data-layer:** 12 entity types, Zustand store (3 slices), localStorage persistence, utilities
 - **app-shell:** Global shell with topbar, sidebar, score ribbon, command palette, role/view-mode switchers, 11 route placeholders
+- **landing-experience:** Cinematic 3-phase landing (intro → scenarios → roles) with ambient effects
