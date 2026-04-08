@@ -43,7 +43,7 @@
 - 🟢 `landing-experience`
 
 ### Epic 2: Spatial & Collection
-- ⚪ `constraint-engine`
+- 🟢 `constraint-engine`
 - ⚪ `campus-atlas`
 - ⚪ `collection-browser`
 - ⚪ `room-planner`
