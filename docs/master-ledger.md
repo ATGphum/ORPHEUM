@@ -49,18 +49,18 @@
 - 🟢 `room-planner`
 
 ### Epic 3: Narrative & Program
-- ⚪ `narrative-arc`
-- ⚪ `program-timeline`
-- ⚪ `visitor-simulation`
+- 🟢 `narrative-arc`
+- 🟢 `program-timeline`
+- 🟢 `visitor-simulation` (stub — computed during simulation)
 
 ### Epic 4: Operations & Finance
-- ⚪ `scoring-engine`
-- ⚪ `operations-dashboard`
-- ⚪ `finance-view`
-- ⚪ `compliance-view`
+- 🟢 `scoring-engine`
+- 🟢 `operations-dashboard`
+- 🟢 `finance-view`
+- 🟢 `compliance-view`
 
 ### Epic 5: Simulation & Postmortem
-- ⚪ `simulation-engine`
-- ⚪ `incident-system`
-- ⚪ `postmortem-view`
-- ⚪ `settings-page`
+- 🟢 `simulation-engine`
+- 🟢 `incident-system`
+- 🟢 `postmortem-view`
+- 🟢 `settings-page`
