@@ -10,3 +10,4 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **app-shell:** Global shell with topbar, sidebar, score ribbon, command palette, role/view-mode switchers, 11 route placeholders
 - **landing-experience:** Cinematic 3-phase landing (intro → scenarios → roles) with ambient effects
 - **constraint-engine:** 16-point room-work validation engine + adjacency conflict analysis
+- **campus-atlas:** Interactive SVG pavilion map with room inspector panel

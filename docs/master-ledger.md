@@ -44,7 +44,7 @@
 
 ### Epic 2: Spatial & Collection
 - 🟢 `constraint-engine`
-- ⚪ `campus-atlas`
+- 🟢 `campus-atlas`
 - ⚪ `collection-browser`
 - ⚪ `room-planner`
 
