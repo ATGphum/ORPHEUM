@@ -38,7 +38,7 @@
 
 ### Epic 1: Foundation
 - 🟢 `data-layer`
-- 🟡 `seed-scenarios` — MUTATION: "seed-scenarios-genesis" (epic: foundation)
+- 🟢 `seed-scenarios`
 - 🟢 `app-shell`
 - 🟢 `landing-experience`
 

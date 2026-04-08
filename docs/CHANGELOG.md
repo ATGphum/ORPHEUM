@@ -13,6 +13,7 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **campus-atlas:** Interactive SVG pavilion map with room inspector panel
 - **collection-browser:** Artwork grid with type/tone/chapter/status filters and detail panel
 - **room-planner:** Room selection, artwork assignment with live 16-point validation preview
+- **seed-scenarios:** 3 complete scenarios (Midnight Bloom, Machine Cathedral, Salt Memory) with 30+ artworks, 15+ rooms, 12+ events, 20+ staff/tasks, 10+ incidents each
 - **scoring-engine:** 9-category scoring system (artistic coherence, narrative flow, ops readiness, budget health, accessibility, safety, conservation, visitor satisfaction, prestige)
 - **narrative-arc:** 5-chapter arc builder with energy curve visualization and chapter detail cards
 - **program-timeline:** Event timeline with room lanes, setup/teardown blocks, conflict detection (room/staff/sound)
