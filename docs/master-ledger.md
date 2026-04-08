@@ -38,8 +38,8 @@
 
 ### Epic 1: Foundation
 - 🟢 `data-layer`
-- ⚪ `seed-scenarios`
-- ⚪ `app-shell`
+- 🟡 `seed-scenarios` — MUTATION: "seed-scenarios-genesis" (epic: foundation)
+- 🟢 `app-shell`
 - ⚪ `landing-experience`
 
 ### Epic 2: Spatial & Collection
