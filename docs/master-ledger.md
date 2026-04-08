@@ -45,8 +45,8 @@
 ### Epic 2: Spatial & Collection
 - 🟢 `constraint-engine`
 - 🟢 `campus-atlas`
-- ⚪ `collection-browser`
-- ⚪ `room-planner`
+- 🟢 `collection-browser`
+- 🟢 `room-planner`
 
 ### Epic 3: Narrative & Program
 - ⚪ `narrative-arc`

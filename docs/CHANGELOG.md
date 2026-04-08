@@ -11,3 +11,5 @@ _All shipped features and architectural milestones are recorded here upon domain
 - **landing-experience:** Cinematic 3-phase landing (intro → scenarios → roles) with ambient effects
 - **constraint-engine:** 16-point room-work validation engine + adjacency conflict analysis
 - **campus-atlas:** Interactive SVG pavilion map with room inspector panel
+- **collection-browser:** Artwork grid with type/tone/chapter/status filters and detail panel
+- **room-planner:** Room selection, artwork assignment with live 16-point validation preview
