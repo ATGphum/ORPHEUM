@@ -1,0 +1,8 @@
+# SYSTEM CHANGELOG
+
+_All shipped features and architectural milestones are recorded here upon domain seal._
+
+## 2026-04-08
+
+- **Genesis:** Project scaffolded with Next.js 15 + TypeScript + Tailwind v4 + Framer Motion + Zustand
+- **Genesis:** Constitution, design doctrine, and 5-epic sequence generated from brief

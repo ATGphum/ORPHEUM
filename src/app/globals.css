@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* ============================================
+   ORPHEUM — Design Doctrine Theme
+   Tailwind v4 CSS-based configuration
+   ============================================ */
+
+@theme inline {
+  /* Colors */
+  --color-obsidian: #0A0A0F;
+  --color-void: #12121A;
+  --color-slate-glass: #1A1A2E;
+  --color-ash: #2A2A3A;
+  --color-smoke: #6B6B80;
+  --color-silver: #B8B8CC;
+  --color-frost: #E8E8F0;
+  --color-ember: #F97316;
+  --color-violet-haze: #7C3AED;
+  --color-deep-violet: #4C1D95;
+  --color-success: #22C55E;
+  --color-danger: #EF4444;
+  --color-caution: #EAB308;
+  --color-info: #3B82F6;
+
+  /* Typography */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Font Sizes */
+  --text-hero: 4rem;
+  --text-hero--line-height: 1.1;
+  --text-hero--letter-spacing: 0.02em;
+  --text-display: 2.5rem;
+  --text-display--line-height: 1.15;
+  --text-display--letter-spacing: 0.01em;
+  --text-heading: 1.5rem;
+  --text-heading--line-height: 1.25;
+  --text-subhead: 1.125rem;
+  --text-subhead--line-height: 1.35;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.625;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.5;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1.4;
+
+  /* Animations */
+  --animate-breathe: breathe 8s ease-in-out infinite;
+  --animate-shimmer: shimmer 2s linear infinite;
+  --animate-pulse-glow: pulse-glow 3s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px 0 rgba(124, 58, 237, 0.1); }
+  50% { box-shadow: 0 0 40px 10px rgba(124, 58, 237, 0.2); }
+}
+
+/* Base styles */
+body {
+  background: var(--color-obsidian);
+  color: var(--color-frost);
+  font-family: var(--font-body);
+}
+
+/* Selection */
+::selection {
+  background: rgba(124, 58, 237, 0.3);
+  color: var(--color-frost);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-ash);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-smoke);
+}
+
+/* Focus ring utility */
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  box-shadow: 0 0 0 2px var(--color-obsidian), 0 0 0 4px var(--color-ember);
+}
